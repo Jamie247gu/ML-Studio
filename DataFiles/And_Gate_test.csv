@@ -1,0 +1,5 @@
+in1,in2,out
+Y,Y,Y
+Y,N,N
+N,N,N
+N,Y,N
